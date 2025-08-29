@@ -1,0 +1,128 @@
+/* Wrapper */
+.ApplicationStatusDataTable_wrapper {
+  border-radius: 6px;
+  overflow-x: hidden;
+  overflow-y: auto;
+  height: 630px;
+}
+
+/* Container */
+.ApplicationStatusDataTable_container {
+  max-height: 400px;
+  overflow-y: auto;
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE & Edge */
+}
+
+.ApplicationStatusDataTable_container::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera */
+}
+
+/* Table */
+.ApplicationStatusDataTable_table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: 7px;
+  border: 1px solid #e6e4f0;
+}
+
+/* Header */
+.ApplicationStatusDataTable_header {
+  font-weight: 600;
+  padding: 10px;
+  text-align: left;
+  background: #fafafa;
+}
+
+.ApplicationStatusDataTable_header_empty {
+  width: 80px;
+}
+
+.ApplicationStatusDataTable_checkbox_header {
+  width: 40px;
+  text-align: center;
+}
+
+/* Body */
+.ApplicationStatusDataTable_body {
+  background: #fff;
+}
+
+.ApplicationStatusDataTable_row {
+  border-bottom: 1px solid #e6e4f0;
+}
+
+.ApplicationStatusDataTable_cell {
+  padding: 10px;
+}
+
+.ApplicationStatusDataTable_checkbox_cell {
+  text-align: center;
+}
+
+/* Checkbox */
+.ApplicationStatusDataTable_checkbox {
+  cursor: pointer;
+}
+
+.ApplicationStatusDataTable_checkbox_indeterminate {
+  background-color: #ccc;
+}
+
+/* Update button */
+.ApplicationStatusDataTable_update_btn {
+  background: #3425ff;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+/* Pagination */
+.ApplicationStatusDataTable_pagination {
+  margin-top: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ApplicationStatusDataTable_pagination_left {
+  font-size: 14px;
+}
+
+.ApplicationStatusDataTable_pagination_highlight {
+  font-weight: 600;
+  color: #3425ff;
+}
+
+.ApplicationStatusDataTable_pagination_right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.ApplicationStatusDataTable_pagination_info {
+  font-size: 14px;
+  color: #666;
+}
+
+.ApplicationStatusDataTable_pagination_buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.ApplicationStatusDataTable_pagination_prev,
+.ApplicationStatusDataTable_pagination_next {
+  background: #f5f5f5;
+  border: 1px solid #ddd;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.ApplicationStatusDataTable_pagination_disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

@@ -1,0 +1,215 @@
+.Application_Status_Table_application_status_table {
+  padding-top: 16px;
+  overflow-y: scroll;
+}
+
+.Application_Status_Table_status_badge {
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 400;
+  display: inline-block;
+}
+
+.Application_Status_Table_status_badge.sold {
+  background-color: #FFF1C2;
+  color: #A3800C;
+  border: 1px solid #A3800C;
+}
+
+.Application_Status_Table_status_badge.confirmed {
+  background-color: #F9FFF4;
+  color: #22C55E;
+  border: 1px solid #22C55E;
+}
+
+.Application_Status_Table_status_badge.damaged {
+  background-color: #FFECEC;
+  color: #C52222;
+  border: 1px solid #C52222;
+}
+
+.Application_Status_Table_status_badge.withpro {
+  background-color: #E0EEFF;
+  color: #0C1BA3;
+  border: 1px solid #0C1BA3;
+}
+
+.Application_Status_Table_table_wrapper {
+  border-radius: 6px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.Application_Status_Table_table_wrapper::-webkit-scrollbar {
+  display: none;
+}
+
+.Application_Status_Table_checkbox_header {
+  width: 40px;
+  text-align: center;
+  border-bottom: 2px solid #dee2e6;
+  vertical-align: middle;
+}
+
+.Application_Status_Table_table_header {
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #84919A !important;
+  border-bottom: 2px solid #dee2e6;
+  padding: 10px;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.Application_Status_Table_table_header_empty {
+  padding: 4px 8px;
+  border-bottom: 2px solid #dee2e6;
+}
+
+.Application_Status_Table_table_body td {
+  border-left: none;
+  border-right: none;
+  border-bottom: 1px solid #e5e7eb;
+  color: #252C32 !important;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 24px;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.Application_Status_Table_table th:first-child,
+.Application_Status_Table_table td:first-child {
+  border-right: 1px solid #dee2e6;
+}
+
+.Application_Status_Table_table tbody tr:nth-child(odd) {
+  --bs-table-bg: #FCFCFC !important;
+}
+
+.Application_Status_Table_table_cell {
+  padding: 10px;
+  border-left: none;
+  border-right: none;
+  border-bottom: 1px solid #e5e7eb;
+  color: #252C32 !important;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 24px;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.Application_Status_Table_table_cell button.Application_Status_Table_update_btn {
+  padding: 6px 18px;
+  margin: 0;
+}
+
+.Application_Status_Table_checkbox_cell {
+  width: 40px;
+  text-align: center;
+  vertical-align: middle;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 19px 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.Application_Status_Table_checkbox_header {
+  border-top-left-radius: 6px;
+}
+
+.Application_Status_Table_custom_checkbox {
+  width: 16px;
+  height: 16px;
+  border: 1.5px solid #aaa;
+  border-radius: 3px;
+  cursor: pointer;
+  display: inline-block;
+  position: relative;
+  background-color: white;
+  transition: all 0.2s ease-in-out;
+  margin-left: 10px;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.Application_Status_Table_custom_checkbox:checked {
+  background-color: #3425FF;
+  border-color: #3425FF;
+}
+
+.Application_Status_Table_update_btn {
+  padding: 0px 18px;
+  border-radius: 39px;
+  border: 1px solid #D8D8D8;
+  background: #E2E2E2;
+  font-size: 14px;
+  cursor: pointer;
+  display: inline-block;
+}
+
+.Application_Status_Table_pagination_content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 16px;
+  color: #57606A;
+  font-size: 12px;
+}
+
+.Application_Status_Table_pagination_content_left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.Application_Status_Table_pagination_highlight {
+  font-weight: 600;
+}
+
+.Application_Status_Table_pagination_content_right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.Application_Status_Table_pagination_info {
+  margin-right: 12px;
+}
+
+.Application_Status_Table_pagination_buttons {
+  display: flex;
+}
+
+button.Application_Status_Table_prev_button,
+button.Application_Status_Table_next_button {
+  padding: 4px 12px;
+  border: 1px solid #dee2e6;
+  font-size: 14px;
+  cursor: pointer;
+  color: #FFFFFF;
+  background-color: #3425FF;
+}
+
+button.Application_Status_Table_prev_button {
+  border-right: none;
+  border-top-left-radius: 6px;
+  border-bottom-left-radius: 6px;
+}
+
+button.Application_Status_Table_next_button {
+  border-top-right-radius: 6px;
+  border-bottom-right-radius: 6px;
+}
+
+button.Application_Status_Table_disabled {
+  background-color: #e2e2e2;
+  color: #888;
+  cursor: not-allowed;
+}

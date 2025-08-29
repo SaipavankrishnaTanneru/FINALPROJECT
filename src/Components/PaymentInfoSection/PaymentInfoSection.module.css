@@ -1,0 +1,165 @@
+.Payment_Info_Section_payment_info_section {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 1rem;
+}
+
+.Payment_Info_Section_payment_section_header {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.Payment_Info_Section_payment_header_content {
+  display: flex;
+  gap: 1rem;
+  align-items: start;
+  justify-content: space-between;
+}
+
+.Payment_Info_Section_payment_special_concession_block {
+  min-width: 220px;
+  text-align: start;
+}
+
+.Payment_Info_Section_payment_concession_value {
+  font-weight: bold;
+  margin: 0;
+}
+
+.Payment_Info_Section_payment_concession_label {
+  font-size: 0.75rem;
+  color: #000000;
+  font-size: 14px;
+}
+
+.Payment_Info_Section_payment_paymode_line {
+  flex: 1;
+  height: 1px;
+  background-color: #ccc;
+}
+
+.Payment_Info_Section_payment_category_options {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-top: 0.5rem;
+  background-color: #F7F7F7;
+  padding: 10px;
+  border-radius: 24px;
+  border: #D2D2D2 solid 1px;
+}
+
+.Payment_Info_Section_payment_category_label {
+  border: none;
+  padding: 5px 8px;
+  font-size: 0.875rem;
+  color: #4b4b4b;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  background: none;
+}
+
+.Payment_Info_Section_payment_category_label.Payment_Info_Section_active {
+  background-color: #3425FF;
+  color: #ffffff;
+  font-weight: 700;
+  border-radius: 24px;
+}
+
+.Payment_Info_Section_payment_category_text {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.Payment_Info_Section_payment_category_label.Payment_Info_Section_active .Payment_Info_Section_payment_category_text {
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.Payment_Info_Section_payment_field_label_wrapper {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.Payment_Info_Section_payment_line {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(to right, #bbb, transparent);
+}
+
+.Payment_Info_Section_payment_mode_icon_slot {
+  width: 16px;
+  height: 16px;
+  margin-right: 0.5rem;
+}
+
+.Payment_Info_Section_payment_form_label {
+  font-weight: 400;
+  color: #344054;
+  font-size: 12px;
+}
+
+.Payment_Info_Section_payment_small_label {
+  font-size: 12px;
+  font-weight: 400;
+  margin: 0;
+}
+
+.Payment_Info_Section_payment_input_group,
+.Payment_Info_Section_payment_checkbox_group,
+.Payment_Info_Section_payment_inputbox_wrapper {
+  margin-bottom: 1rem;
+}
+
+.Payment_Info_Section_payment_error_message {
+  color: red;
+  font-size: 0.75rem;
+}
+
+.Payment_Info_Section_payment_app_fee_section {
+  margin-bottom: 1rem;
+}
+
+.Payment_Info_Section_payment_label_line_container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.Payment_Info_Section_payment_form_actions {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 2rem;
+  width: 100%;
+}
+
+.Payment_Info_Section_payment_empty_field {
+  flex: 1;
+}
+
+.Payment_Info_Section_payment_form_grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+
+.Payment_Info_Section_payment_form_row {
+  display: contents;
+}
+
+.Payment_Info_Section_payment_fw_semibold {
+  font-weight: 500;
+  color: #82808F;
+  font-size: 14px;
+}
